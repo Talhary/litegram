@@ -1,0 +1,8 @@
+.ai/
+build/
+bin/
+*.keystore
+*.jks
+.env
+.DS_Store
+Thumbs.db
